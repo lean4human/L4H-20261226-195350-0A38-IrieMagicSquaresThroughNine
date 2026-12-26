@@ -9,5 +9,33 @@
   "harness_revision": "2013bfc6f06d0a547d796402183209880f496026",
   "repository": "lean4human/L4H-20261226-195350-0A38-IrieMagicSquaresThroughNine",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "ecdf4e025aec152a9ca58d813eb6ec3ce37a87b8f681b2429a1a6367efbb5aa7",
+      "source": {
+        "revision": "b9c2ffe6dbdc5f6ea40ed4ceee52f3f2d7407f35",
+        "path": "README.md",
+        "sha256": "cc3c1aa7a2a95c68dcf2392700f4b19b54f394e6d6caaebdc5e7d40389c7272c",
+        "authors": [
+          "Tatsunori Irie"
+        ],
+        "locator": "Tatsunori Irie, MathOverflow question 519933, revision twelve, last sentence reporting the calculation for orders three through nine, with the preceding definition and list.",
+        "prior_credit": "Tatsunori Irie reports this computer check in the last sentence of MathOverflow question 519933. In a December 26, 2026 reply to Shahrooz Janbaz he gives counts for the row and column partitions."
+      },
+      "reading": {
+        "en": {
+          "statement": "For every integer $3\\le n\\le 9$ and every normal magic square of order $n$, the following holds.\n\nAt least one line contains at least one of the following patterns.\n\n1. Two consecutive values $a,a+1$.\n2. Three values $a<b<c$ with $a+c=2b$.\n3. Three distinct values $a,b,c$ with $a+b=c$.\n4. Four pairwise distinct values $a,b,c,d$ with $a+b=c+d$.\n\nAll values in the chosen pattern must belong to that one line.",
+          "title": "Irie’s four additive patterns in normal magic squares of orders three through nine",
+          "value": "Check the exact seven orders covered by the computation. The target concerns all normal magic squares in that interval and makes no claim about order ten."
+        },
+        "zh": {
+          "statement": "对每个满足 $3\\le n\\le 9$ 的整数 $n$ 和每个 $n$ 阶正规幻方，以下结论成立。\n\n至少有一条线含有以下四种结构中的至少一种。\n\n1. 两个连续整数 $a,a+1$。\n2. 三个成等差数列的数 $a<b<c$，满足 $a+c=2b$。\n3. 三个互异的数 $a,b,c$，满足 $a+b=c$。\n4. 四个两两互异的数 $a,b,c,d$，满足 $a+b=c+d$。\n\n所选结构中的数必须全在同一条线上。",
+          "title": "三至九阶正规幻方中的四种加法结构",
+          "value": "核实原文报告的七个阶数，覆盖这一范围内所有正规幻方。十阶及以上的情况留给一般猜想。"
+        }
+      }
+    }
+  }
 }
